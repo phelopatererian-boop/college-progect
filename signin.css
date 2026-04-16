@@ -1,0 +1,112 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: rgb(219, 226, 232);
+  background: linear-gradient(
+    0deg,
+    rgba(219, 226, 232, 1) 0%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  background-repeat: no-repeat;
+  margin: 0;
+  background-size: contain;
+  font-family: "Merriweather", serif;
+  color: #171a53;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  font-size: large;
+  padding: 10px;
+  background-image: linear-gradient(
+    to right,
+    rgb(150, 139, 207),
+    rgb(16, 0, 243)
+  );
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: space-between;
+
+}
+ul {
+    font-size: larger;
+  display: flex;
+  list-style: none;
+  justify-content: space-between;
+  gap: 20px;
+}
+legend {
+  display: flex;
+  justify-content: center;
+  font-size: 40px;
+}
+/* main{
+
+} */
+.sign {
+  display: grid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* input {
+    display: grid;
+    align-items: center;
+    justify-content: space-between;
+    justify-content: center;
+} */
+
+fieldset {
+  margin-top: 50px;
+  border: #171a53 solid 3px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 35px;
+  font-size: large;
+}
+main {
+  height: 800px;
+  padding: 20px;
+  border-radius: 20px;
+  justify-content: center;
+  align-items: center;
+}
+/* ------------------------- */
+.submit {
+  border-radius: 10px;
+}
+.submit:hover{
+  background-color: aquamarine;
+}
+.submit:active {
+  background-color: rgb(6, 69, 37);
+  color: aliceblue;
+}
+/* ------------------------------------ */
+.putton{
+    justify-content: center;
+    justify-content: space-between;
+}
+a{
+ text-decoration: none;
+ color: beige;
+}
+/* ------------------------- */
+.page__footer {
+  background: #171a53;
+  display: flex;
+  padding: 10px;
+  color: #fff;
+ margin-top: auto;
+}
+.page__footer p {
+  color: #fff;
+}

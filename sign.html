@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign in</title>
+    <link rel="stylesheet" href="signin.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="login.html"> <-- login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="sign">
+        <fieldset>
+          <legend>sign in</legend>
+
+          <label for="name">
+            <input class="Name" type="text" placeholder="Name" />
+          </label>
+          <label>
+            <input class="tel" type="tel" placeholder="Telephone Number" />
+          </label>
+          <label>
+            <input class="Email" type="email" placeholder="Email" />
+          </label>
+          <label>
+            <input class="password" type="password" placeholder="password" />
+            <button type="button" onclick="togglePassword()">
+              Show / Hide
+            </button>
+          </label>
+            <input class="submit" type="submit" />
+        </fieldset>
+      </div>
+    </main>
+    <footer class="page__footer">
+      <p>&copy benha</p>
+    </footer>
+    <script src="signin.js"></script>
+  </body>
+</html>
